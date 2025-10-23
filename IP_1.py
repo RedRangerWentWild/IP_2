@@ -65,9 +65,12 @@ def search_student():
         reader = csv.reader(csv_file)
         print('\t'.join(student_fields))
         for row in reader:
+            if not row:  # skip empty rows
+             continue
             if row[0] == search_roll:
-                print('\t'.join(row))
-                student_found = True
+             print('\t'.join(row))
+             student_found = True
+
 
     if not student_found:
         print("Roll number not found in database!")
