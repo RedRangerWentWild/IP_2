@@ -2,7 +2,7 @@ import csv
 
 # Define global variables
 student_fields = ['roll', 'name', 'age', 'email', 'phone']
-student_database = "/Users/aadikalra/OSS-Eng/p1/opensox-revamp/components/DCODEH1/oss-23/opensox-frontend/app/camp-org/Hacktober/Algo-DS-Hub-for-Hacktoberfest/HacktoberFest/Algo-DS-Hub-for-Hacktoberfest/algorithms/tree/traversal/java/helloJIII/D2/code-snippets/jj/love-leetcode-frontend/src/components/kk/love-leetcode-frontend/src/components/hij/C-Language-Programs/d3/C-Language-Programs/Sudkou_Solver/kl/C-Language-Programs/Recursion/D8/C-Language-Programs/math/IP2/student_database.csv"
+student_database = "C:\\Users\\ANYA SINGH\\Downloads\\student_database.csv"
 
 
 def display_menu():
